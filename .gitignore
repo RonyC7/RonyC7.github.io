@@ -1,0 +1,11 @@
+# Archivos que se quedan solo en la computadora
+fotos/LEEME.txt
+fotos/escudo-xelaju.png
+fotos/escudo-barcelona.png
+
+# Archivos del sistema y de OneDrive
+desktop.ini
+Thumbs.db
+.DS_Store
+*.tmp
+~$*
